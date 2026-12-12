@@ -160,3 +160,4 @@ input:focus, textarea:focus, select:focus, button:focus-visible { outline: 3px s
 #show.idle { cursor: none; }
 #show .fade-in { animation: fxFade .45s ease both; }
 .attrib { font-size: 12px; color: var(--muted); text-align: center; margin-top: 28px; }
+@media (max-width: 979px) { .preview { order: -1; } }
